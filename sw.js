@@ -1,5 +1,5 @@
-const CACHE = 'alaa-work-v7';
-const SHELL = ['./', './index.html', './styles.css?v=5', './fonts.css', './app.js?v=5', './manifest.json', './data.json',
+const CACHE = 'alaa-work-v8';
+const SHELL = ['./', './index.html', './styles.css?v=5', './fonts.css', './app.js?v=6', './manifest.json', './data.json',
   './cairo-arabic.woff2', './cairo-latin.woff2',
   './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 

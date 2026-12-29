@@ -302,9 +302,14 @@ function weekRows(d) {
 function healthPanel(d) {
   const meta = d.meta || {};
   const unconfirmed = meta.studio_status !== 'confirmed';
-  const stale = staleInfo(d).stale;
+  const freshness = staleInfo(d);
+  const stale = freshness.stale;
   const cardClass = unconfirmed || stale ? 'health-card uncertain' : 'health-card healthy';
-  const healthText = stale ? 'البيانات قديمة' : (unconfirmed ? 'Studio غير مؤكد' : 'البيانات وStudio مؤكدين');
+  const healthText = freshness.hours === null
+    ? 'وقت تحديث السجل غير معروف'
+    : stale
+      ? 'سجل الشغل قديم'
+      : (unconfirmed ? 'السجل محدث · Studio غير مؤكد' : 'السجل وStudio مؤكدان');
   const lastStudioRead = meta.studio_last_success_at ? longDate(meta.studio_last_success_at) : '—';
   const note = unconfirmed
     ? 'القائمة محدثة من سجلات الشغل. حالة القنوات غير مؤكدة الآن، وأي حالة في Studio تحت هي من آخر قراءة ناجحة فقط.'

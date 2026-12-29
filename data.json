@@ -2,16 +2,15 @@
   "meta": {
     "owner": "آلاء رزق",
     "company": "قنوات آلاء رزق",
-    "updated_at": "2026-12-28T20:27:53+02:00",
+    "updated_at": "2026-12-29T09:13:20+02:00",
     "timezone": "Africa/Cairo",
     "telegram": "https://t.me/instinct_telegram_bot",
-    "stale_after_hours": 24,
+    "stale_after_hours": 6,
     "studio_status": "unconfirmed",
     "studio_last_success_at": "2026-12-28T19:57:44+02:00",
-    "studio_last_attempt_at": "2026-12-28T20:01:36+02:00",
-    "studio_note": "آخر محاولة قراءة لم تعرض حالة القنوات؛ القوائم المعروضة من آخر قراءة ناجحة فقط.",
-    "records_status": "current",
-    "records_checked_at": "2026-12-28T20:27:53+02:00"
+    "studio_last_attempt_at": "2026-12-29T09:10:25+02:00",
+    "studio_note": "حاولنا قراءة القناتين اليوم لكن القوائم لم تظهر؛ الحالات أدناه محفوظة من آخر قراءة ناجحة فقط.",
+    "records_checked_at": "2026-12-29T09:13:20+02:00"
   },
   "channels": [
     {
@@ -19,14 +18,14 @@
       "name": "Where the Money Goes",
       "name_ar": "وِذر ذا موني جووز",
       "about": "شرح فلوس وبيزنس",
-      "cadence": "فيلم طويل كل جمعة 18:00، وShort يوميًا 19:00 بتوقيت القاهرة"
+      "cadence": "فيلم طويل كل جمعة 18:00 وموعد قرار قبل يومين؛ Short يوميًا 19:00 بتوقيت القاهرة"
     },
     {
       "id": "bobby",
       "name": "Bobby Kids",
       "name_ar": "بوبي كيدز",
       "about": "أنيميشن أطفال",
-      "cadence": "فيلم طويل الأربعاء والسبت، وShort يوميًا 19:00 بتوقيت القاهرة"
+      "cadence": "فيلم طويل واحد أسبوعيًا عند 16:00، وShort يوميًا 19:00 بتوقيت القاهرة"
     }
   ],
   "videos": [
@@ -46,7 +45,7 @@
       "views_read_at": null,
       "url": null,
       "source_todo_id": "todo-01MASXTMQGK4XR129KKXJ4NAT9",
-      "note": "فيلم البطة قيد الإنتاج؛ موعد النشر مستهدف وليس مجدولًا في Studio."
+      "note": "34 من 168 لقطة فيها حركة مولّدة، و19 من 35 لقطة من الفئة A متحركة. موعد 30 ديسمبر 16:00 مستهدف، وليس مجدولًا في Studio."
     },
     {
       "id": "record-todo-01MAXNAQ3B7DBP7C7CYZ743G77",
@@ -71,8 +70,8 @@
       "title": "Seven profitable work-from-home freelance options",
       "channel": "money",
       "type": "long",
-      "status": "in_production",
-      "record_status": "in_production",
+      "status": "ready",
+      "record_status": "ready",
       "studio_status": "not_listed",
       "studio_checked_at": "2026-12-28T19:57:44+02:00",
       "date": "2027-01-08T18:00:00+02:00",
@@ -82,7 +81,7 @@
       "views_read_at": null,
       "url": null,
       "source_todo_id": "todo-01MAYJDH21GPZYRFDW3M2ZNNHH",
-      "note": "العنوان في السجل مبدئي؛ النص أُقفل وبدأ بناء الفيديو."
+      "note": "الفيلم انتهى؛ التسليم لم يتم بعد. موعد النشر المسجل 8 يناير 18:00."
     },
     {
       "id": "record-todo-01MAYB76XVBYX1J7YRD0STZ3ZM",
@@ -100,7 +99,7 @@
       "views_read_at": null,
       "url": null,
       "source_todo_id": "todo-01MAYB76XVBYX1J7YRD0STZ3ZM",
-      "note": "جاهز؛ آلاء ترفعه بنفسها يوم 29 ديسمبر الساعة 18:00."
+      "note": "جاهز للرفع اليدوي من آلاء اليوم الساعة 18:00؛ الموعد ليس مجدولًا في Studio."
     },
     {
       "id": "studio-PYxsNpYtS_Q",
@@ -674,39 +673,47 @@
   ],
   "today": [
     {
-      "id": "today-money-short",
-      "title": "شورت قناة الفلوس",
+      "id": "today-wfh-upload",
+      "title": "7 Work-From-Home Jobs That Actually Pay",
       "channel": "money",
-      "status": "نُشر",
+      "status": "جاهز للرفع",
       "owner": "آلاء",
-      "note": "$1,700 buys the machine. The average one sells $525 a month. · نُشر 28 ديسمبر، وظهر له 3 مشاهدات في آخر قراءة ناجحة."
+      "note": "آلاء ترفعه اليوم الساعة 18:00؛ لا يظهر في آخر قراءة ناجحة من Studio."
+    },
+    {
+      "id": "today-money-short",
+      "title": "Short يومي لقناة الفلوس",
+      "channel": "money",
+      "status": "مستني 19:00",
+      "owner": "آلاء",
+      "note": "موعد اليومي 19:00؛ عنوان نسخة 29 ديسمبر غير مسجل، لذلك لم نضف فيديو محددًا للقائمة."
     },
     {
       "id": "today-duck-film",
-      "title": "فيلم البطة",
+      "title": "Where is Mommy duck",
       "channel": "bobby",
       "status": "شغّال",
       "owner": "آلاء",
-      "note": "فيلم البطة قيد الإنتاج؛ موعد النشر مستهدف وليس مجدولًا في Studio."
+      "note": "34 من 168 لقطة فيها حركة مولّدة؛ الموعد المستهدف 30 ديسمبر 16:00 وغير مجدول في Studio."
     }
   ],
   "week": [
     {
-      "id": "week-money-short",
-      "title": "شورت قناة الفلوس",
-      "kind": "anchor",
-      "cadence": "كل يوم 19:00 بتوقيت القاهرة",
-      "next": "2026-12-29T19:00:00+02:00",
-      "status": "الجاي",
-      "owner": "آلاء"
-    },
-    {
       "id": "week-remote-jobs",
       "title": "7 Work-From-Home Jobs That Actually Pay",
       "kind": "anchor",
-      "cadence": "جاهز؛ الرفع من آلاء",
+      "cadence": "جاهز؛ الرفع اليدوي من آلاء، غير مجدول في Studio",
       "next": "2026-12-29T18:00:00+02:00",
       "status": "جاهز للرفع",
+      "owner": "آلاء"
+    },
+    {
+      "id": "week-money-short",
+      "title": "Short قناة الفلوس",
+      "kind": "anchor",
+      "cadence": "كل يوم 19:00؛ عنوان نسخة اليوم غير مسجل",
+      "next": "2026-12-29T19:00:00+02:00",
+      "status": "الجاي",
       "owner": "آلاء"
     },
     {
@@ -722,7 +729,7 @@
       "id": "week-seven-ways",
       "title": "7 Ways to Get Paid Fast ($1,700 to $1.3M a Year)",
       "kind": "anchor",
-      "cadence": "مجدول في Studio",
+      "cadence": "مجدول في آخر قراءة ناجحة من Studio",
       "next": "2027-01-01T18:00:00+02:00",
       "status": "الجاي",
       "owner": "آلاء"
@@ -731,7 +738,7 @@
       "id": "week-mama",
       "title": "Where is Mama",
       "kind": "anchor",
-      "cadence": "موعد مستهدف، غير مجدول في Studio",
+      "cadence": "موعد مستهدف، غير مجدول في Studio؛ يعتمد على duck وصوت مطلوب قبل 1 يناير",
       "next": "2027-01-02T16:00:00+02:00",
       "status": "قيد الإنتاج",
       "owner": "آلاء"
@@ -742,22 +749,22 @@
     {
       "id": "o-duck",
       "title": "Where is Mommy duck",
-      "why": "قيد الإنتاج؛ الموعد المستهدف 30 ديسمبر 16:00."
+      "why": "34 من 168 لقطة فيها حركة مولّدة؛ الموعد المستهدف 30 ديسمبر 16:00."
     },
     {
       "id": "o-mama",
       "title": "Where is Mama",
-      "why": "الإنتاج والصوت؛ الموعد المستهدف 2 يناير 16:00."
+      "why": "الإنتاج والصوت؛ الموعد المستهدف 2 يناير 16:00، والصوت مطلوب قبل 1 يناير."
     },
     {
       "id": "o-upload",
       "title": "7 Work-From-Home Jobs That Actually Pay",
-      "why": "جاهز؛ ينتظر الرفع اليدوي من آلاء يوم 29 ديسمبر."
+      "why": "جاهز؛ الرفع اليدوي من آلاء اليوم الساعة 18:00، وليس مجدولًا في Studio."
     },
     {
       "id": "o-freelance",
       "title": "Seven profitable work-from-home freelance options",
-      "why": "بناء الفيديو بدأ بعد قفل النص."
+      "why": "الفيلم انتهى؛ تسليمه لآلاء ما زال معلّقًا، وموعد النشر المسجل 8 يناير 18:00."
     },
     {
       "id": "o-media",
@@ -791,12 +798,12 @@
       "name": "الإنتاج",
       "icon": "scissors",
       "active": true,
-      "note": "فيلم البطة قيد الإنتاج",
+      "note": "Where is Mommy duck قيد الإنتاج؛ 34 لقطة بحركة مولّدة",
       "items": [
         {
           "title": "Where is Mommy duck",
           "status": "قيد الإنتاج",
-          "belongs": "Bobby Kids · الموعد المستهدف 30 ديسمبر 16:00"
+          "belongs": "Bobby Kids · 34 من 168 لقطة بحركة مولّدة · الهدف 30 ديسمبر 16:00"
         }
       ]
     },
@@ -819,11 +826,11 @@
       "name": "الكتابة",
       "icon": "pen",
       "active": true,
-      "note": "سيناريو العمل الحر مقفول، وبناء الفيديو بدأ",
+      "note": "فيلم العمل الحر انتهى؛ التسليم ما زال معلّقًا",
       "items": [
         {
           "title": "Seven profitable work-from-home freelance options",
-          "status": "قيد الإنتاج",
+          "status": "جاهز؛ التسليم لم يتم بعد",
           "belongs": "Where the Money Goes · 8 يناير"
         },
         {
@@ -838,7 +845,7 @@
       "name": "النشر",
       "icon": "send",
       "active": true,
-      "note": "الشورت اتنشر، وفيلم العمل من المنزل جاهز لرفعه",
+      "note": "Short 28 ديسمبر منشور في آخر قراءة ناجحة؛ WFH جاهز للرفع اليوم",
       "items": [
         {
           "title": "$1,700 buys the machine. The average one sells $525 a month.",
@@ -866,7 +873,7 @@
       "items": [
         {
           "title": "شورت يومي لقناة الفلوس",
-          "status": "الجاي 29 ديسمبر 19:00",
+          "status": "الجاي 29 ديسمبر 19:00؛ عنوان اليوم غير مسجل",
           "belongs": "Where the Money Goes"
         },
         {
