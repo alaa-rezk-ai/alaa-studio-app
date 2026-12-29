@@ -2,15 +2,15 @@
   "meta": {
     "owner": "آلاء رزق",
     "company": "قنوات آلاء رزق",
-    "updated_at": "2026-12-29T09:13:20+02:00",
+    "updated_at": "2026-12-29T11:03:32+02:00",
     "timezone": "Africa/Cairo",
     "telegram": "https://t.me/instinct_telegram_bot",
     "stale_after_hours": 6,
     "studio_status": "unconfirmed",
     "studio_last_success_at": "2026-12-28T19:57:44+02:00",
-    "studio_last_attempt_at": "2026-12-29T09:10:25+02:00",
-    "studio_note": "حاولنا قراءة القناتين اليوم لكن القوائم لم تظهر؛ الحالات أدناه محفوظة من آخر قراءة ناجحة فقط.",
-    "records_checked_at": "2026-12-29T09:13:20+02:00"
+    "studio_last_attempt_at": "2026-12-29T11:02:54+02:00",
+    "studio_note": "حاولنا قراءة القناتين الساعة 11:02 لكن القوائم لم تظهر؛ حالات Studio أدناه من آخر قراءة ناجحة فقط.",
+    "records_checked_at": "2026-12-29T11:03:32+02:00"
   },
   "channels": [
     {
@@ -45,7 +45,7 @@
       "views_read_at": null,
       "url": null,
       "source_todo_id": "todo-01MASXTMQGK4XR129KKXJ4NAT9",
-      "note": "34 من 168 لقطة فيها حركة مولّدة، و19 من 35 لقطة من الفئة A متحركة. موعد 30 ديسمبر 16:00 مستهدف، وليس مجدولًا في Studio."
+      "note": "40 من 168 لقطة فيها حركة مولّدة (19 من 35 لقطة من الفئة A)، و128 لقطة تتحرك بكاميرا EDL. الأربعون اجتازت الفحص وهي موجودة في الرندر الحالي. موعد 30 ديسمبر 16:00 مستهدف، وليس مجدولًا في Studio."
     },
     {
       "id": "record-todo-01MAXNAQ3B7DBP7C7CYZ743G77",
@@ -81,7 +81,7 @@
       "views_read_at": null,
       "url": null,
       "source_todo_id": "todo-01MAYJDH21GPZYRFDW3M2ZNNHH",
-      "note": "الفيلم انتهى؛ التسليم لم يتم بعد. موعد النشر المسجل 8 يناير 18:00."
+      "note": "الفيلم انتهى، والرابط والوصف والغطاء سُلّمت لآلاء. الرفع من طرفها مستهدف 8 يناير 18:00؛ لم يُرفع في Studio."
     },
     {
       "id": "record-todo-01MAYB76XVBYX1J7YRD0STZ3ZM",
@@ -99,7 +99,7 @@
       "views_read_at": null,
       "url": null,
       "source_todo_id": "todo-01MAYB76XVBYX1J7YRD0STZ3ZM",
-      "note": "جاهز للرفع اليدوي من آلاء اليوم الساعة 18:00؛ الموعد ليس مجدولًا في Studio."
+      "note": "جاهز للرفع اليدوي من آلاء اليوم الساعة 18:00؛ ليس مجدولًا في Studio حسب السجل."
     },
     {
       "id": "studio-PYxsNpYtS_Q",
@@ -694,7 +694,7 @@
       "channel": "bobby",
       "status": "شغّال",
       "owner": "آلاء",
-      "note": "34 من 168 لقطة فيها حركة مولّدة؛ الموعد المستهدف 30 ديسمبر 16:00 وغير مجدول في Studio."
+      "note": "40 من 168 لقطة فيها حركة مولّدة (19 من 35 لقطة من الفئة A)، و128 تتحرك بكاميرا EDL؛ موعد 30 ديسمبر 16:00 مستهدف وغير مجدول في Studio."
     }
   ],
   "week": [
@@ -749,7 +749,7 @@
     {
       "id": "o-duck",
       "title": "Where is Mommy duck",
-      "why": "34 من 168 لقطة فيها حركة مولّدة؛ الموعد المستهدف 30 ديسمبر 16:00."
+      "why": "40 من 168 لقطة فيها حركة مولّدة؛ الأربعون اجتازت الفحص، و128 لقطة تتحرك بكاميرا EDL. الموعد المستهدف 30 ديسمبر 16:00."
     },
     {
       "id": "o-mama",
@@ -764,7 +764,7 @@
     {
       "id": "o-freelance",
       "title": "Seven profitable work-from-home freelance options",
-      "why": "الفيلم انتهى؛ تسليمه لآلاء ما زال معلّقًا، وموعد النشر المسجل 8 يناير 18:00."
+      "why": "الفيلم انتهى والرابط والوصف والغطاء سُلّمت لآلاء؛ رفعه من طرفها مستهدف 8 يناير 18:00."
     },
     {
       "id": "o-media",
@@ -798,12 +798,12 @@
       "name": "الإنتاج",
       "icon": "scissors",
       "active": true,
-      "note": "Where is Mommy duck قيد الإنتاج؛ 34 لقطة بحركة مولّدة",
+      "note": "Where is Mommy duck قيد الإنتاج؛ 40 لقطة بحركة مولّدة",
       "items": [
         {
           "title": "Where is Mommy duck",
           "status": "قيد الإنتاج",
-          "belongs": "Bobby Kids · 34 من 168 لقطة بحركة مولّدة · الهدف 30 ديسمبر 16:00"
+          "belongs": "Bobby Kids · 40/168 بحركة مولّدة، 128 بحركة كاميرا EDL · الهدف 30 ديسمبر 16:00"
         }
       ]
     },
@@ -826,11 +826,11 @@
       "name": "الكتابة",
       "icon": "pen",
       "active": true,
-      "note": "فيلم العمل الحر انتهى؛ التسليم ما زال معلّقًا",
+      "note": "فيلم العمل الحر انتهى، والرابط والوصف والغطاء سُلّمت لآلاء",
       "items": [
         {
           "title": "Seven profitable work-from-home freelance options",
-          "status": "جاهز؛ التسليم لم يتم بعد",
+          "status": "جاهز؛ تم تسليمه لآلاء",
           "belongs": "Where the Money Goes · 8 يناير"
         },
         {
@@ -845,7 +845,7 @@
       "name": "النشر",
       "icon": "send",
       "active": true,
-      "note": "Short 28 ديسمبر منشور في آخر قراءة ناجحة؛ WFH جاهز للرفع اليوم",
+      "note": "Short 28 ديسمبر منشور في آخر قراءة ناجحة؛ WFH جاهز لرفعه اليوم",
       "items": [
         {
           "title": "$1,700 buys the machine. The average one sells $525 a month.",
