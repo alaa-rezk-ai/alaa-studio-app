@@ -2,15 +2,15 @@
   "meta": {
     "owner": "آلاء رزق",
     "company": "قنوات آلاء رزق",
-    "updated_at": "2026-12-30T20:11:39+02:00",
+    "updated_at": "2026-12-30T23:02:27+02:00",
     "timezone": "Africa/Cairo",
     "telegram": "https://t.me/instinct_telegram_bot",
     "stale_after_hours": 6,
     "studio_status": "unconfirmed",
     "studio_last_success_at": "2026-12-30T08:04:45+02:00",
-    "studio_last_attempt_at": "2026-12-30T20:04:13+02:00",
-    "studio_note": "ظلت صفحة YouTube Studio فارغة بعد إعادة قراءة واحدة عند 20:04 بتوقيت القاهرة؛ لم تُقرأ قوائم القناتين، والحالة غير مؤكدة. آخر قراءة ناجحة للقائمتين تبقى 08:04:45. تم التحقق علنًا من فيديو 8,000 ساعة وShort المال وShort الأطفال.",
-    "records_checked_at": "2026-12-30T20:11:39+02:00"
+    "studio_last_attempt_at": "2026-12-30T23:01:30+02:00",
+    "studio_note": "ظلت صفحة YouTube Studio فارغة بعد إعادة قراءة واحدة عند 23:01 بتوقيت القاهرة؛ لم تُقرأ قوائم القناتين، والحالة غير مؤكدة. آخر قراءة ناجحة للقائمتين تبقى 08:04:45.",
+    "records_checked_at": "2026-12-30T23:02:27+02:00"
   },
   "channels": [
     {
