@@ -499,17 +499,25 @@ function videoRow(v) {
 
 function screenVideos(d) {
   const c = counts(d);
-  const rank = { in_production: 0, ready: 1, scheduled: 2, planned: 3, idea: 4, published: 5, untracked: 6 };
-  const videos = [...(d.videos || [])].sort((a, b) => {
-    const ar = rank[a.record_status || a.status] ?? 6;
-    const br = rank[b.record_status || b.status] ?? 6;
-    if (ar !== br) return ar - br;
-    return String(a.target_at || a.date || '9999').localeCompare(String(b.target_at || b.date || '9999'));
-  });
-  const list = videos.map(videoRow).join('');
+  const videos = Array.isArray(d.videos) ? d.videos : [];
+  const newestFirst = (a, b) => {
+    const dateA = a.target_at || a.scheduled_for || a.planned_for || a.date || '';
+    const dateB = b.target_at || b.scheduled_for || b.planned_for || b.date || '';
+    if (dateA && dateB) return String(dateB).localeCompare(String(dateA));
+    if (dateA) return -1;
+    if (dateB) return 1;
+    return String(a.title || '').localeCompare(String(b.title || ''));
+  };
+  const channels = Array.isArray(d.channels) ? d.channels : [];
+  const groups = channels.map((channel) => {
+    const channelVideos = videos.filter((video) => video.channel === channel.id).sort(newestFirst);
+    const list = channelVideos.map(videoRow).join('');
+    const rows = list ? `<div class="rows">${list}</div>` : '<div class="empty-note">مفيش فيديوهات مسجّلة.</div>';
+    return `<section aria-label="${esc(channel.name)}"><h2 class="section-title"><bdi>${esc(channel.name)}</bdi> <span>(${dash(channelVideos.length)})</span></h2><div class="accent-line"></div>${rows}</section>`;
+  }).join('');
   const unmatched = videos.filter((v) => v.channel === 'bobby' && v.source_record_id && v.studio_status === 'not_listed' && v.record_status === 'published').length;
   const note = unmatched ? `<p class="inventory-caveat">ملاحظة: سجل الشغل فيه ${unmatched} فيديو Bobby Kids منشور ما لقيناش له صفًا مطابقًا في آخر قراءة ناجحة من Studio. سيبناه ظاهرًا لحد ما يتحدد عنوانه.</p>` : '';
-  const body = list ? `<div class="rows">${list}</div>${note}` : '<div class="empty-note">مفيش فيديوهات مسجّلة.</div>';
+  const body = groups ? `${groups}${note}` : '<div class="empty-note">مفيش فيديوهات مسجّلة.</div>';
   return subScreen('فيديوهات', `${dash(c.videos)} فيديو مسجّل بالحالة والتاريخ. حالة سجل الشغل منفصلة عن آخر قراءة من YouTube Studio.`, body);
 }
 
